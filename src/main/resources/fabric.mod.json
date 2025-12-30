@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "faction-battles",
+	"version": "${version}",
+	"name": "Faction Battles",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/faction-battles/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"factionbattles.FactionBattles"
+		],
+		"client": [
+			"factionbattles.FactionBattlesClient"
+		],
+		"fabric-datagen": [
+			"factionbattles.FactionBattlesDataGenerator"
+		]
+	},
+	"mixins": [
+		"faction-battles.mixins.json",
+		{
+			"config": "faction-battles.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
